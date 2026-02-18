@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "locationping",
+	"version": "1.0.0",
+	"name": "LocationPing",
+	"description": "A mod to sync waypoints via an external server.",
+	"authors": [
+		"User"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/locationping/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.alexjones.locationping.LocationPing"
+		],
+		"client": [
+			"net.alexjones.locationping.LocationPingClient"
+		],
+		"modmenu": [
+			"net.alexjones.locationping.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"locationping.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.10",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
